@@ -46,3 +46,45 @@ Drink the current selected potion
 
 * **Show Oblivion Bar Modifier**  
 Same as **Show Bar Modifier** but for the small oblivion bar  
+
+
+## Settings
+General configuration options
+#### Bar Configuration
+* **SpellHotbar Mode**  
+set the main behavior of the mod
+1. Cast Directly  
+   Default behavior, cast spells and powers when pressing their hotkeys
+2. Equip  
+   Instead of casting directly, spells and powers are equipped. When hand mode is set for a Spell (Left, Right or Dual) this is respected.
+3. Oblivion-Style  
+ Try to mimic oblivion by setting a spell to a single slot. There is also a potion slot if the keybind is defined. This requires to set keybinds for Oblivion mode. This adds a 2nd bar with 1-3 slots (Spell, Potion, Power) which can be individually positioned. The regular bar is for slotting the skills.
+
+* **Disable Non-Modifier Bar**  
+When using Modifier Keybinds (e.g. Shift+1) this can be used to disable the non-modifier bar (just pressing 1). This can be used to avoid key clashes and only used hotbar with the three modifiers. 1-8 for example can then be used as vanilla favorites. The hotbar will also be hidden when no modifier is pressed while this is enabled.
+
+* **Slots per Bar**  
+Can be used to reduce the number of slots per bar.  
+
+* **Show HUD Bar**  
+Define when the hotbar is shown. Can be overriden by using the "Show Bar Modifier" keybind.
+
+* **Show Bar Text**  
+Define when the Name of the bar is displayed, Fade will show it shortly when a switch happens.
+
+* **Show HUD Bar (Vampire Lord)**  
+Define when the hotbar is shown while in Vampire Lord form.  
+
+* **Show HUD Bar (Werewolf)**  
+Define when the hotbar is shown while in Werewolf form.  
+_(NOTE: currently there is no supported Mod that adds switchable powers to Werewolf, leave this to Never)_  
+
+* **Use Default bar when Sheathed**  
+Revert to default bar when your weapon is sheathed instead of using the weapon specific bar.  
+
+* **Disable Menu Rendering**  
+Hide SpellHotbar in the Magic Menu and Inventory, useful when using the "Advanced Bind Menu" and don't whant the regular one to show up at all.
+
+* **Use Key Icons**  
+Instead of text, display keybinds by Icons. This requires ImGui Icons ([Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/114790)). UI theme specific reskins work too. Recommended when using controller buttons.
+
