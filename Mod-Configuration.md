@@ -110,4 +110,4 @@ Can be used to create vertical bars or blocks when using "Bar" layout
 * **Circle Radius**  
 Radius when using circle layout, unit is size of a slot.  
 * **Cross Distance**  
-Distance between crosses when using "cross" Layout
+Horizontal distance between crosses when using "cross" Layout. Unit is % of screen size.
