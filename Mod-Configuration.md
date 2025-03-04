@@ -88,3 +88,26 @@ Hide SpellHotbar in the Magic Menu and Inventory, useful when using the "Advance
 * **Use Key Icons**  
 Instead of text, display keybinds by Icons. This requires ImGui Icons ([Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/114790)). UI theme specific reskins work too. Recommended when using controller buttons.
 
+#### Bar Positioning
+* **Layout**  
+layout of the bar. 
+1. Bar  
+Horizontal or Vertical Bar, Blocks are also possible, controlled by "Slots per Row"
+2. Circle  
+Orient Slots in a circle  
+3. Cross  
+Layout Slots in a cross or multiple crosses, recommended to use with 4 or 8 slots. 
+* **Anchor Point**  
+Anchor for positioning, important for transferability of presets between different resolutions 
+* **Slot Scale**  
+Size multiplier on all Slots  
+* **Slot Spacing**  
+Spacing between slots  
+* **Offset X & Y**   
+Bar position offset, dependant on "Anchor Point". Absolute sizes are resolution scaled when saved or exported.  
+* **Slots per Row**  
+Can be used to create vertical bars or blocks when using "Bar" layout  
+* **Circle Radius**  
+Radius when using circle layout, unit is size of a slot.  
+* **Cross Distance**  
+Distance between crosses when using "cross" Layout
