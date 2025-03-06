@@ -111,3 +111,66 @@ Can be used to create vertical bars or blocks when using "Bar" layout
 Radius when using circle layout, unit is size of a slot.  
 * **Cross Distance**  
 Horizontal distance between crosses when using "cross" Layout. Unit is % of screen size.
+
+#### Gameplay
+* **Potion GCD**  
+Set a cooldown in seconds when using a potion via hotbar. When using a mod that adds a behavior based drinking animation, you may want to reduce this. 
+
+#### Oblivion Mode Bar
+Only relevant when using oblivion mode
+* **Slot Scale**  
+* **Slot Spacing**  
+* **Offset X** 
+* **Offset Y** 
+* **Anchor Point**  
+* **Show Oblivion Bar**  
+Same as the regular bar.
+* **Show Power**  
+Add a slot to display the currently equipped power, this is just visual
+* **Show Main Bar After**
+When hiding the main bar it will be displayed for a short time if you keep a Hotkey pressed for the specified amount of time.  
+* **Vertical Oblivion Bar**  
+Orient the oblivion bar vertically
+ 
+## Bars
+![Bars MCM](https://github.com/pWn3d1337/Skyrim_SpellHotbar/blob/master/Screenshots/settings_bars.png)
+* **Enabled**  
+enable this specific Bar, if a Bar is disabled it's parent bar is used instead, the default bar cannot be disabled.
+* **Inherit Mode**  
+change how this bar inherits from parent. If you do not use modifiers only disabling inheritence is relevant. Otherwise you can change if the non-modifier bar is inherited or the parent's bar with the same-modifier. e.G: "CTRL-Ranged" inherit from "Ranged" or "CTRL-Default".
+
+## Perks
+Configure the Battlemage Perktree perks
+* **Disable Perk Requirements**  
+All effects are treated as active and do not require the perks. Can be used for testing of when you don't want to use custom skill framework.
+* **Require Half-Cost Perk**  
+Spell procs can only be used on spells you know the Half-Cost Perk for. This is not working with many Perk/Spell overhauls since the concept of having a Half-cost perk gets abandoned.
+* **Spell Proc Cooldown**  
+When consuming a proc you cannot gain a new one for this amount of seconds, there are perks to reduce this to 80% and 60% of that time.
+* **Timed Block Window**  
+Time after starting a block a hit is considered as "timed block" to trigger the perk.
+* **Block Proc Chance, Power Attack Proc Chance, Sneak Attack Proc Chance, Critical Strike Proc Chance**  
+Chance to trigger the respective perks  
+
+## Presets
+![Presets_MCM](https://github.com/pWn3d1337/Skyrim_SpellHotbar/blob/master/Screenshots/settings_presets.png)
+This allows you to load & save the MCM config or your slotted skills to/from .json file. Exported profiles are stored in your `Documents/MyGames/Skyrim Special Edition/SpellHotbar` Folder
+
+## Spells
+Allows to open ingame Spell and Potion Editors. This allows you to change the icons of spells and other data like animations. This is stored in your SKSE co-save and different per character.
+
+## Util
+#### Data
+* **Reload Resources**  
+Only needed when you create your own spell configs, this will reload all images without needing to restart the game. (Currently Fonts are not reloadable)
+* **Reload Spell Data**  
+Only needed when you create your own spell configs, this will reload all spell settings without needing to restart.
+* **Clear all Bars**  
+Every slot on every bar will be empty after this.
+#### Bar Positioning
+* **Drag Bar**  
+Show a draggable window to scale/reposition the bar. Mouse input will be captured during this and not forwarded to the game. You can leave the mode by pressing ESC or the X on the frame. You can leave the menu with tab during this mode to see the position in your ingame UI.
+* **Drag Oblivion Mode Bar**  
+Same as "Drag Bar" but for the oblivion mode bar
+#### Add/Remove Powers  
+Learn / Unlearn the Spellhotbar added powers. This is not saved in profiles.
